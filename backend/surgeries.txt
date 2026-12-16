@@ -1,0 +1,15 @@
+Appendectomy | appendicitis
+Knee replacement | knee replacement
+Hip replacement | hip replacement
+Hysterectomy | hysterectomy
+Cataract surgery | cataract
+Partial nephrectomy | kidney cancer
+Colon resection | colorectal cancer
+Thyroidectomy | thyroid cancer
+Tonsillectomy | tonsillitis
+Cesarean section | cesarean delivery
+Coronary artery bypass surgery | coronary artery bypass surgery
+Spinal fusion | spinal stenosis
+Bariatric surgery | weight loss surgery
+Carpal tunnel release | carpal tunnel syndrome
+Rotator cuff repair | rotator cuff injuries
